@@ -1,7 +1,7 @@
 # Technical Repository and Project Inventory
 
 **Project:** DNS_LASR — Mitigation-by-Design Security Framework  
-**Repository purpose:** Project archive, technical inventory and research showcase
+**Repository purpose:** Project archive, technical inventory and research showcase  
 **Environment record:** November 2026  
 
 ---
