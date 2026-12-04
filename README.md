@@ -103,3 +103,18 @@ python scripts/perm_engine.py \
 Test 2 artefacts are stored under `t2/`, including model variants, reports, manifests, benchmark outputs and results.
 
 Do not modify the original Test 1 evidence or baseline M3 models.
+
+## Copyright and Usage
+
+**All Rights Reserved.**
+
+Unless otherwise identified, the original scripts, documentation and
+figures in this repository are proprietary project materials.
+
+No general permission is granted to copy, modify, redistribute,
+republish or commercially exploit these materials without prior written
+permission from the relevant copyright holder.
+
+Third-party software, models and other materials remain subject to their
+respective licences and terms. The proprietary notice does not override
+third-party rights.
